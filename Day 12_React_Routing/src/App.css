@@ -1,0 +1,76 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+.navbar {
+  background: #243b55;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links a.active {
+  color: #ffd166;
+  font-weight: bold;
+  border-bottom: 2px solid #ffd166;
+  padding-bottom: 5px;
+}
+
+.page {
+  padding: 50px;
+  text-align: center;
+}
+
+.page h1 {
+  color: #243b55;
+  margin-bottom: 20px;
+}
+
+.page p {
+  margin: 12px;
+  font-size: 17px;
+}
+
+.student-card {
+  background: white;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 400px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.student-card a {
+  display: inline-block;
+  margin-top: 12px;
+  background: #243b55;
+  color: white;
+  padding: 10px 18px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.student-card a:hover {
+  background: #3c6382;
+}
